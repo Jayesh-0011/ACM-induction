@@ -1,0 +1,38 @@
+.scroll-container {
+  width: 100%;
+  overflow: hidden;
+  background: rgb(39, 163, 205);
+  color: black;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.scroll-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 12s linear infinite;
+}
+
+.scroll-content {
+  display: flex;
+  gap: 2rem;
+  padding-right: 4rem; /* space between loops */
+}
+
+.scroll-content span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Smooth infinite marquee */
+@keyframes marquee {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%); /* move by half, because we duplicated content */
+  }
+}

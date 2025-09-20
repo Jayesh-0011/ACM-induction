@@ -1,0 +1,28 @@
+@keyframes starFall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(var(--fall-distance)) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.star::before {
+  content: '\f005';
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  text-shadow: 0 0 5px #fff,
+               0 0 20px #fff,
+               0 0 50px #fff;
+}
+
+.star {
+  animation: starFall linear forwards;
+  position: absolute;
+  top: -20px;
+}

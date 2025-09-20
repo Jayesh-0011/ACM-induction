@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "username": "Riya Sharma",
+    "role": "Intern",
+    "company": "TechCorp",
+    "rating": 5,
+    "reviewText": "Amazing experience! Learned a lot and the team was super supportive.",
+    "date": "2025-09-01"
+  },
+  {
+    "id": 2,
+    "username": "Amit Joshi",
+    "role": "Intern",
+    "company": "InnovateX",
+    "rating": 4,
+    "reviewText": "Good internship, meaningful projects, but sometimes a bit hectic.",
+    "date": "2025-08-28"
+  },
+  {
+    "id": 3,
+    "username": "Sneha Kulkarni",
+    "role": "Intern",
+    "company": "ACME Solutions",
+    "rating": 5,
+    "reviewText": "Great mentorship and real-world exposure. Highly recommend!",
+    "date": "2025-08-20"
+  },
+  {
+    "id": 4,
+    "username": "Rohit Verma",
+    "role": "Intern",
+    "company": "NextGen Labs",
+    "rating": 3,
+    "reviewText": "Average experience. Some tasks were repetitive, but learned teamwork.",
+    "date": "2025-08-15"
+  },
+  {
+    "id": 5,
+    "username": "Priya Singh",
+    "role": "Intern",
+    "company": "TechCorp",
+    "rating": 4,
+    "reviewText": "Good exposure to real projects, friendly colleagues, and flexible timings.",
+    "date": "2025-08-10"
+  }
+]
